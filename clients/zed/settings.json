@@ -1,0 +1,13 @@
+{
+  "context_servers": {
+    "reveata": {
+      "source": "custom",
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://reveata.com/api/mcp"
+      ]
+    }
+  }
+}

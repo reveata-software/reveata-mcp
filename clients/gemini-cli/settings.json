@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "reveata": {
+      "httpUrl": "https://reveata.com/api/mcp"
+    }
+  }
+}

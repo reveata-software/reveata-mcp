@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.reveata/reveata",
+  "title": "Reveata",
+  "description": "Revenue-first web analytics: traffic, goals, funnels and revenue per channel. Sign in with OAuth.",
+  "version": "1.0.0",
+  "websiteUrl": "https://reveata.com/mcp",
+  "icons": [
+    {
+      "src": "https://reveata.com/icon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://reveata.com/api/mcp"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "reveata",
+  "version": "1.0.0",
+  "description": "Ask about your website's traffic, revenue, goals and funnels with your Reveata analytics.",
+  "mcpServers": {
+    "reveata": {
+      "httpUrl": "https://reveata.com/api/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
