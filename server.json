@@ -3,7 +3,7 @@
   "name": "com.reveata/reveata",
   "title": "Reveata",
   "description": "Revenue-first web analytics: traffic, goals, funnels and revenue per channel. Sign in with OAuth.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://reveata.com/mcp",
   "icons": [
     {
@@ -19,5 +19,9 @@
       "type": "streamable-http",
       "url": "https://reveata.com/api/mcp"
     }
-  ]
+  ],
+  "repository": {
+    "url": "https://github.com/reveata-software/reveata-mcp",
+    "source": "github"
+  }
 }
